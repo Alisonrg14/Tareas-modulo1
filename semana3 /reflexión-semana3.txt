@@ -1,0 +1,1 @@
+Al llevar un registro de cambios con Git es crucial porque permite rastrear 

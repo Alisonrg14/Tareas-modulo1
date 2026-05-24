@@ -1,0 +1,14 @@
+git clone 
+pwd
+ls
+cd semana2
+touch preguntas-semana2.txt
+touch reflexion-semana2
+touch comandos-terminal.txt
+git Branch
+git checkout -b 
+git status
+git add .
+git status
+git commit -m ""
+git push origin

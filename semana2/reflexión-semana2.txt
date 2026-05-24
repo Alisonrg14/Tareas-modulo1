@@ -1,0 +1,8 @@
+Saber navegar y organizar archivos por la terminal es vital para un desarrollador porque maximiza la velocidad de trabajo, permite automatizar tareas repetitivas y facilita la gestión remota de servidores. Además, es la base fundamental para utilizar sistemas de control de versiones como Git y herramientas modernas de compilación. 
+A continuación, te detallo las razones clave que hacen que esta habilidad sea indispensable:
+Automatización y scripts: La terminal te permite crear scripts (en Bash, Zsh, etc.) para automatizar tareas rutinarias de tu proyecto, como crear carpetas base, compilar código o respaldar bases de datos con un solo comando.
+Control de versiones integrado: Dominar la terminal es el paso previo y necesario para desenvolverte con soltura en Git, herramienta estándar en la industria para el control de versiones y el trabajo colaborativo.
+Despliegue y servidores: La mayoría de los servidores en la nube (como AWS, Google Cloud o Azure) se administran exclusivamente mediante la terminal (SSH). Saber moverte por ellos es obligatorio para desplegar o mantener aplicaciones en producción.
+Consistencia entre entornos: A diferencia de los exploradores visuales (como el Finder de Mac o el Explorador de Windows), que cambian drásticamente según el sistema operativo, la terminal (con herramientas como Bash o Zsh) ofrece un entorno de trabajo unificado y consistente sin importar la computadora que uses.
+Acceso a herramientas avanzadas: Gran parte de las herramientas modernas de desarrollo (gestores de paquetes, linters, frameworks) operan de forma nativa desde la línea de comandos, requiriendo que estés ubicado en el directorio correcto de tu proyecto para funcionar. Únete a nosotros
+Blog y noticias.
