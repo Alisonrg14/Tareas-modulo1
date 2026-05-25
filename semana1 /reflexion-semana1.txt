@@ -1,1 +1,7 @@
-	Estos tres conceptos se relacionan a través del trabajo colaborativo y ético en la era digital. El uso responsable de Internet es la base ética; la participación ciudadana es la aplicación de este uso para incidir en la sociedad; y Git representa la aplicación técnica de estos mismos principios para construir proyectos de forma ordenada. 
+La relación principal radica en que los tres conceptos son pilares de la democracia y colaboración en la era digital:
+el uso responsable de la información garantiza la veracidad, la participación ciudadana ejerce el derecho a la incidencia pública,
+y herramientas como Git trasladan esta colaboración organizada al desarrollo técnico. 
+El uso responsable de la información: Exige verificar datos y fuentes antes de compartirlos, evitando la desinformación.
+Participación ciudadana: Una ciudadanía informada exige transparencia y datos abiertos para incidir de manera constructiva.
+Git: Funciona como una "máquina del tiempo" y un registro de auditoría. Cada cambio realizado tiene un autor, una fecha
+ y una justificación exacta (el commit), permitiendo una trazabilidad total que fomenta la transparencia en el código.

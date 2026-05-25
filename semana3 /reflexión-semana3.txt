@@ -1,1 +1,10 @@
-Al llevar un registro de cambios con Git es crucial porque permite rastrear 
+Permite a los equipos documentar cada modificación, identificar quién realizó el cambio, cuándo se hizo y por qué, garantizando la integridad del proyecto.
+Ventajas principales Reversión de errores: Si una nueva función rompe el código, puedes volver a una versión anterior estable en segundos.
+Trabajo en equipo simultáneo: Permite a múltiples desarrolladores trabajar al mismo tiempo sin sobrescribir el código de los demás.
+Experimentación segura: puedes crear ramas separadas (aisladas) para probar nuevas ideas sin afectar el programa principal. 
+ Auditoría y responsabilidad: El historial detallado ayuda a identificar qué línea de código causó un problema y quién la escribió.
+ Impacto en la gestión de proyectos Documentación continúa: Cada cambio incluye un mensaje explicativo, creando un historial que sirve como bitácora viva del proyecto.
+ Integración con plataformas: Facilita la conexión con herramientas como GitHub o GitLab para realizar revisiones de código y automatizar despliegues.
+ Para profundizar en cómo estas capacidades mejoran la productividad y la calidad del código, puedes revisar la guía de Atlassian sobre por qué usar Git.
+ ¿Qué es GIT y por qué es tan importante en el control de versiones?10/11/2023 — GIT sirve para administrar y controlar versiones de código fuente. 
+ Facilita la colaboración en proyectos de software, ya que permite a varios programadores.	
